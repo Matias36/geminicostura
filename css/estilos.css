@@ -1,0 +1,202 @@
+/* ========================================= */
+/* ========== HEADER Y NAVEGACIÓN ========== */
+/* Fijar la barra de navegación en la parte superior */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1050;
+  width: 100%;
+}
+/* Estilos para el header degradado y navbar */
+/* ========================================= */
+.bg-gradient-custom {
+  background: linear-gradient(270deg, #3bbf74, #9fd8a3, #3bbf74);
+  background-size: 400% 400%;
+  animation: gradientMove 8s ease-in-out infinite;
+  min-height: 120px;
+  display: flex;
+  align-items: center;
+  width: 100vw;
+  box-sizing: border-box;
+}
+
+
+.icono {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #e3ffe3;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px;
+}
+
+footer {
+  display: flex;
+  background-color: #3bbf74;
+  color: #e3ffe3;
+  padding: 20px 0;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+}
+
+.pie {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* =================== RESPONSIVE =================== */
+@media (max-width: 768px) {
+  .bg-gradient-custom {
+    /* Mantener en fila inicio, etc */
+    text-align: center;
+    padding: 1.5rem 0.5rem;
+    min-height: 80px;
+  }
+  .bg-gradient-custom img {
+    margin-left: 1rem;
+    max-width: 80px;
+  }
+}
+
+/* =================== ANIMACIONES =================== */
+@keyframes gradientMove {
+  0% {background-position: 0% 50%;}
+  50% {background-position: 100% 50%;}
+  100% {background-position: 0% 50%;}
+}
+/* =================== CARRUSEL Y BANNERS =================== */
+/* Bordes redondeados carrusel */
+#bannerCarousel, .carousel-inner {
+  border-radius: 20px;
+  overflow: hidden;
+}
+/* =================== PRODUCTOS =================== */
+
+.card-img-top {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+  border-radius: 20px;
+}
+
+.card {
+  height: 100%;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+}
+/* Ajuste de tamaño para los banners del carrusel */
+.banner-media {
+  height: 450px;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 20px;
+  width: 100%;
+  display: block;
+}
+
+/* =================== BODY Y TIPOGRAFÍA =================== */
+body {
+  background-color: #e3ffe3;
+  font-family: Arial, sans-serif;
+}
+
+/* =================== TITULOS =================== */
+h2 {
+  margin-top: 2rem;
+  color: #333;
+  text-align: center;
+}
+
+/* =================== NAVBAR =================== */
+.navbar-brand {
+  display: block;
+  margin: 0 auto;
+  text-align: center;
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.navbar .container {
+  justify-content: center;
+}
+
+/* =================== CARD Y HOVER =================== */
+.card {
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+/* =================== BOTÓN AGREGAR AL CARRITO =================== */
+.btn-agregar-carrito {
+  background-color: #9fd8a3;
+  color: #222;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1.2rem;
+  transition: background 0.2s, color 0.2s;
+  display: inline-block;
+}
+.btn-agregar-carrito:hover, .btn-agregar-carrito:focus {
+  background-color: #38c74b;
+  color: #ffffff;
+}
+
+/* =================== BADGE NUEVO =================== */
+.badge.bg-success {
+  font-size: 1em !important;
+  padding: 0.5em 1em !important;
+  border-radius: 1em !important;
+  min-width: 70px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+/* =================== NAV-LINK =================== */
+.nav-item .nav-link {
+  color: #3bbf74 !important;
+  font-weight: bold;
+}
+
+/* =================== PROMO SEMANAL =================== */
+.promo-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 0.375rem 0.375rem 0 0;
+}
+
+/* =================== BOTÓN SCROLL-TO-TOP =================== */
+#btn-top {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 999;
+  background: #198754;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  cursor: pointer;
+  transition: 0.2s;
+}
+#btn-top:hover {
+  background: #145c32;
+}

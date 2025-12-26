@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gémini Costura</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" href="img/luna.png" type="image/x-icon">
+
+</head>
+
+<body id="top">
+
+  <!-- Header con logo y descarga de catálogo PDF -->
+  <header class="bg-gradient-custom text-white py-4">
+    <div class="container">
+      <div class="row justify-content-center align-items-center">
+        <div class="col-12 text-center position-relative">
+          <!-- Botón para descargar el catálogo en PDF -->
+          <a href="img/Gemini.pdf" download class="position-absolute start-0 top-50 translate-middle-y" style="left: 0;">
+            <img src="img/descagarpdf.webp" alt="Descargar PDF" width="30">
+          </a>
+          <!-- Logo principal -->
+          <img src="img/gemini.png" alt="Logo Gémini" style="max-width:150px; display:block; margin:0 auto;">
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Barra de navegación principal -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container">
+      <!-- Botón menú hamburguesa para móvil -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <!-- Enlaces de navegación -->
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="#top">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#lomasbuscado">Productos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+        <!-- Buscador de productos -->
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Buscar productos..." aria-label="Buscar">
+          <button class="btn btn-outline-success" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Carrusel de banners con imágenes y video -->
+  <div class="container">
+    <div id="bannerCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="2000">
+      <div class="carousel-inner">
+        <!-- Banner 1: imagen -->
+        <div class="carousel-item active">
+          <img src="img/banner1.jpg" class="d-block w-100 banner-media" alt="Banner 1">
+        </div>
+        <!-- Banner 2: imagen -->
+        <div class="carousel-item">
+          <img src="img/banner3.png" class="d-block w-100 banner-media" alt="Banner 2">
+        </div>
+        <!-- Banner 3: video -->
+        <div class="carousel-item">
+          <video class="d-block w-100 banner-media" autoplay loop muted playsinline>
+            <source src="img/banner2.mp4" type="video/mp4">
+            Tu navegador no soporta el video.
+          </video>
+        </div>
+      </div>
+      <!-- Controles del carrusel -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Sección de productos destacados: Lo más buscado -->
+  <main id="lomasbuscado" class="container my-5">
+    <h2>Lo más buscado</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <a href="producto1.html" class="text-decoration-none">
+          <div class="card h-100 shadow-sm portfolio-card">
+            <img src="img/bolosmatero.jpg" class="card-img-top" alt="Bolso Matero">
+            <div class="card-body">
+              <div class="card-text d-flex justify-content-between align-items-center">
+                <span>Bolso Matero</span><span class="precio">$5000</span>
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="producto2.html" class="text-decoration-none">
+          <div class="card h-100 shadow-sm portfolio-card">
+            <img src="img/carteraazul.jpg" class="card-img-top" alt="Mini Bag">
+            <div class="card-body">
+              <div class="card-text d-flex justify-content-between align-items-center">
+                <span>Mini Bag</span><span class="precio">$3500</span>
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="producto3.html" class="text-decoration-none">
+          <div class="card h-100 shadow-sm portfolio-card">
+            <img src="img/yerberayazucarera.jpg" class="card-img-top" alt="Yerbera y azucarera">
+            <div class="card-body">
+              <div class="card-text d-flex justify-content-between align-items-center">
+                <span>Yerbera y azucarera</span><span class="precio">$4200</span>
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="producto4.html" class="text-decoration-none">
+          <div class="card h-100 shadow-sm portfolio-card">
+            <img src="img/portacelular.jpg" class="card-img-top" alt="Portacelular">
+            <div class="card-body">
+              <div class="card-text d-flex justify-content-between align-items-center">
+                <span>Portacelular</span><span class="precio">$2800</span>
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="producto5.html" class="text-decoration-none">
+          <div class="card h-100 shadow-sm portfolio-card">
+            <img src="img/cartucheraboca.jpg" class="card-img-top" alt="Cartuchera boca">
+            <div class="card-body">
+              <div class="card-text d-flex justify-content-between align-items-center">
+                <span>Cartuchera boca</span><span class="precio">$2100</span>
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+      <div class="col-md-4">
+        <a href="producto6.html" class="text-decoration-none">
+          <div class="card h-100 shadow-sm portfolio-card">
+            <img src="img/mochibren.jpg" class="card-img-top" alt="Mochila Bren">
+            <div class="card-body">
+              <div class="card-text d-flex justify-content-between align-items-center">
+                <span>Mochila B</span><span class="precio">$2100</span>
+              </div>
+            </div>
+          </div>
+        </a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Sección de promociones semanales -->
+  <section class="container my-5">
+    <h2>Promo Semanal</h2>
+    <div class="row g-4">
+      <div class="col-md-6">
+        <div class="card"><img src="img/promo1.jpg" class="card-img-top promo-img" alt="Promo 1">
+          <div class="card-body">
+            <p class="card-text">COMBO ESCOLAR - Mochi + cartuchera</p>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card">
+          <video class="card-img-top promo-img" autoplay loop muted playsinline>
+            <source src="img/promo2.mp4" type="video/mp4">
+          </video>
+          <div class="card-body">
+            <p class="card-text">2x1 en carteras!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario de contacto -->
+  <section id="contacto" class="container my-5">
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="card p-4 shadow-sm">
+          <h4 class="mb-3 text-center">Contacto</h4>
+          <!-- Formulario para que el usuario envíe su consulta -->
+          <form>
+            <div class="mb-3">
+              <label for="nombreContacto" class="form-label">Nombre</label>
+              <input type="text" class="form-control" id="nombreContacto" placeholder="Tu nombre" required>
+            </div>
+            <div class="mb-3">
+              <label for="emailContacto" class="form-label">Correo electrónico</label>
+              <input type="email" class="form-control" id="emailContacto" placeholder="tunombre@email.com" required>
+            </div>
+            <div class="mb-3">
+              <label for="mensajeContacto" class="form-label">Mensaje</label>
+              <textarea class="form-control" id="mensajeContacto" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-success w-100">Enviar</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pie de página con créditos y redes sociales -->
+  <footer>
+    <div class="pie">
+      <p>Desarrollado por Carrazana Brenda y Alonso Germán</p>
+      <p>Redes Sociales
+        <a href="https://www.instagram.com/geminicostura/" target="_blank" rel="noopener noreferrer">
+          <img src="img/ig.png" alt="Instagram" width="20">
+        </a>
+      </p>
+      <p>© 2025 Gemini Costura. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante para volver arriba -->
+  <button id="btn-top" title="Volver arriba" aria-label="Volver arriba">↑</button>
+  <script>
+    // Al hacer clic en el botón, vuelve suavemente al inicio de la página
+    document.getElementById('btn-top').onclick = function() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+  </script>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

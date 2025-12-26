@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portacelular | Gémini Costura</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" href="img/constelaciongemini.png" type="image/x-icon">
+</head>
+
+<body>
+  <!-- ========================================= -->
+  <!-- ========== HEADER Y NAVEGACIÓN ========== -->
+  <!-- Barra de navegación principal con logo y enlaces -->
+  <!-- ========================================= -->
+  <header style="padding-top: 0;">
+    <nav class="navbar navbar-expand-lg navbar-light bg-light"
+      style="position: fixed; top: 0; left: 0; width: 100%; z-index: 1050;">
+      <div class="container">
+        <!-- Logo y enlace al inicio -->
+        <a class="navbar-brand d-flex align-items-center" href="index.html">
+          <img src="img/geminiverdeoscuro.png" alt="Logo Gémini"
+            style="max-width:80px; height:auto; margin-right:8px;">
+        </a>
+        <!-- Botón para menú hamburguesa en móvil -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <!-- Menú de navegación -->
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item"><a class="nav-link" href="index.html#top">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#lomasbuscado">Productos</a></li>
+            <li class="nav-item"><a class="nav-link" href="index.html#contacto">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <div style="height: 80px;"></div>
+  <!-- =================================================== -->
+  <!-- ========== CONTENIDO PRINCIPAL DEL PRODUCTO ========== -->
+  <!-- Incluye galería, info, formas de pago y contacto -->
+  <!-- =================================================== -->
+  <div class="container my-5">
+    <div class="row">
+      <!-- ========== Galería de imágenes del producto ========== -->
+      <div class="col-md-6">
+        <!-- Carrusel para mostrar imágenes del producto -->
+        <div id="galeriaPortacelular" class="carousel slide mb-3" data-bs-ride="carousel">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img src="img/portacelular.jpg" class="d-block w-100 rounded" alt="Portacelular 1">
+            </div>
+
+          </div>
+          <button class="carousel-control-prev" type="button" data-bs-target="#galeriaPortacelular"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button class="carousel-control-next" type="button" data-bs-target="#galeriaPortacelular"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
+      </div>
+      <!-- ========== Información principal del producto ========== -->
+      <div class="col-md-6">
+        <!-- Título, precio y formulario para seleccionar cantidad y agregar al carrito -->
+        <h1>Portacelular</h1>
+        <span class="precio d-block mb-2" style="font-size:1.5em;">$2800</span>
+        <form class="d-flex align-items-center mb-3 gap-2" style="max-width: 350px;">
+          <label for="cantidad4" class="mb-0">Cantidad:</label>
+          <input type="number" id="cantidad4" name="cantidad" min="1" value="1" class="form-control"
+            style="width: 70px;">
+          <a href="https://wa.me/5491151568239" class="btn btn-agregar-carrito" target="_blank">Agregar al carrito</a>
+        </form>
+        <!-- Descripción del producto -->
+        <p>Portacelular práctico y seguro, con correa ajustable y bolsillo extra para llaves o tarjetas.</p>
+        <!-- Características principales -->
+        <ul>
+          <li>Material: Jean</li>
+          <li>Colores: Negro, azul, rosa</li>
+          <li>Ideal para salidas y deporte</li>
+        </ul>
+        <!-- ========== Formas de pago disponibles ========== -->
+        <div class="mt-2 mb-2">
+          <h5>Formas de pago</h5>
+          <ul>
+            <li>Efectivo</li>
+            <li>Transferencia bancaria</li>
+            <li>Mercado Pago</li>
+            <li>Tarjeta de débito y crédito (consultar promociones)</li>
+          </ul>
+          <img src="img/mefiosdepago.png" alt="Medios de pago"
+            style="max-width:350px; margin:0 0 10px 0; display:inline-block; vertical-align:middle;">
+        </div>
+        <!-- ========== Botones de contacto directo ========== -->
+        <a href="https://wa.me/5491151568239" class="btn btn-success mt-3">Consultar por WhatsApp</a>
+        <a href="https://www.instagram.com/geminicostura/" class="btn btn-success mt-3" target="_blank">Ir a
+          Instagram</a>
+      </div>
+    </div>
+    <!-- =================================================== -->
+    <!-- ========== PRODUCTOS RELACIONADOS ========== -->
+    <!-- Sección de productos relacionados con imágenes y nombres -->
+    <!-- =================================================== -->
+    <div class="mt-5">
+      <h3>Productos relacionados</h3>
+      <div class="row g-4">
+        <!-- ========== Producto relacionado 1 ========== -->
+        <div class="col-md-4">
+          <a href="producto1.html" class="text-decoration-none">
+            <div class="card">
+              <div class="ratio ratio-1x1">
+                <img src="img/crema.jpg" class="card-img-top object-fit-cover" alt="Bolso Matero"
+                  style="object-fit:cover; width:100%; height:100%;">
+              </div>
+              <div class="card-body">
+                <div class="card-text d-flex justify-content-between align-items-center">
+                  <span>Mini Bag Crema</span><span class="precio">$5000</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <!-- ========== Producto relacionado 2 ========== -->
+        <div class="col-md-4">
+          <a href="producto2.html" class="text-decoration-none">
+            <div class="card">
+              <div class="ratio ratio-1x1">
+                <img src="img/verde.jpg" class="card-img-top object-fit-cover" alt="Mini Bag"
+                  style="object-fit:cover; width:100%; height:100%;">
+              </div>
+              <div class="card-body">
+                <div class="card-text d-flex justify-content-between align-items-center">
+                  <span>Mini Bag Verde</span><span class="precio">$3500</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+        <!-- ========== Producto relacionado 3 ========== -->
+        <div class="col-md-4">
+          <a href="producto3.html" class="text-decoration-none">
+            <div class="card">
+              <div class="ratio ratio-1x1">
+                <img src="img/rojo.jpg" class="card-img-top object-fit-cover" alt="Yerbera y azucarera"
+                  style="object-fit:cover; width:100%; height:100%;">
+              </div>
+              <div class="card-body">
+                <div class="card-text d-flex justify-content-between align-items-center">
+                  <span>Mini Bag Rojo</span><span class="precio">$4200</span>
+                </div>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================= -->
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <!-- ========================================= -->
+  <footer>
+    <div class="pie">
+      <p>Desarrollado por Carrazana Brenda y Alonso Germán</p>
+      <p>Redes Sociales
+        <a href="https://www.instagram.com/geminicostura/" target="_blank" rel="noopener noreferrer">
+          <img src="img/ig.png" alt="Instagram" width="20">
+        </a>
+      </p>
+      <p>© 2025 Gemini Costura. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
